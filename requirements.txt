@@ -1,0 +1,16 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-mistralai
+langchain-tavily
+openai
+python-dotenv
+tiktoken
+fastapi
+uvicorn
+requests
+beautifulsoup4
+tavily-python
